@@ -1,0 +1,14 @@
+{
+  "name": "charis-painting-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/build.mjs --serve"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "gsap": "3.15.1",
+    "three": "0.188.0"
+  }
+}
